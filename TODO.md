@@ -1,0 +1,17 @@
+- [ ] Replace src/App.jsx with a full guided step-by-step verification flow (Landing -> Identity -> Personal Details -> Documents -> Face -> OTP -> Processing -> Success -> Dashboard)
+- [ ] Implement persistent top progress indicator with animated transitions and green/blue step states
+- [ ] Create government-style layout (dark blue header + logo, footer links)
+- [ ] Add reusable UI components (floating labels, selectable cards, drag-drop upload, OTP inputs, loading widgets)
+- [ ] Implement each screen’s required UI + animations:
+  - [ ] Landing: fade-in + Start Verification CTA
+  - [ ] Identity Selection: selectable option cards + check animation
+  - [ ] Personal Details: floating labels + validation states + inline errors
+  - [ ] Document Verification: drag-drop uploads (front/back) + previews + success badge
+  - [ ] Face Verification: camera-style frame + scanning lines + progress state
+  - [ ] OTP Verification: 6 boxes w/ auto-focus + countdown + resend + loading
+  - [ ] Processing: rotating reassurance messages + circular progress
+  - [ ] Success: animated check + confetti + Continue button
+  - [ ] Dashboard: status cards + vertical timeline + quick action cards
+- [ ] Overhaul styling in src/App.css and src/index.css for responsive premium government look
+- [ ] Run npm run lint and npm run dev; sanity-check all screens
+
